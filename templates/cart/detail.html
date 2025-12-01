@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1>Carrinho</h1>
 {% if items %}
 <ul>
@@ -8,4 +9,16 @@
 <p>Total: R$ {{ total }}</p>
 {% else %}
 <p>Carrinho vazio.</p>
+=======
+<h1>Carrinho</h1>
+{% if items %}
+<ul>
+  {% for it in items %}
+    <li>{{ it.produto.nome }} — {{ it.quantity }} — R$ {{ it.subtotal }}</li>
+  {% endfor %}
+</ul>
+<p>Total: R$ {{ total }}</p>
+{% else %}
+<p>Carrinho vazio.</p>
+>>>>>>> d14a300608998e26739299033485cc14190cc18f
 {% endif %}

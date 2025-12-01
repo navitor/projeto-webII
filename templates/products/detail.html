@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 <form action="{% url 'cart:add' produto.id %}" method="post" class="add-to-cart">
   {% csrf_token %}
   <input type="number" name="quantity" value="1" min="1">
   <button type="submit">Adicionar ao carrinho</button>
+=======
+<form action="{% url 'cart:add' produto.id %}" method="post" class="add-to-cart">
+  {% csrf_token %}
+  <input type="number" name="quantity" value="1" min="1">
+  <button type="submit">Adicionar ao carrinho</button>
+>>>>>>> d14a300608998e26739299033485cc14190cc18f
 </form>

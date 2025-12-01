@@ -594,7 +594,11 @@ header a:hover {
 
 .logo {
   font-size: 1.6rem;
+<<<<<<< HEAD
   font-weight: 950;
+=======
+  font-weight: 700;
+>>>>>>> d14a300608998e26739299033485cc14190cc18f
   color: var(--cor-secundaria);
   text-decoration: none;
 }
